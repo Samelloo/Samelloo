@@ -1,6 +1,6 @@
 
 # 💫 About Me:
-🔭 I’m currently Intern at Telaga Biru Sdn. Bhd.<br>👯 I’m looking to collaborate on Artificial Intelligence<br>🤝 I’m looking for help with You Guys for developing my skills<br>🌱 I’m currently learning Machine Learning & Artificial Intelligence<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently Study at Universiti Teknikal Malaysia Melaka.<br>👯 I’m looking to collaborate on Artificial Intelligence<br>🤝 I’m looking for help with You Guys for developing my skills<br>🌱 I’m currently learning Machine Learning & Artificial Intelligence<br>💬 Ask me about<br>⚡ Fun fact
 
 
 ## 🌐 Socials:
